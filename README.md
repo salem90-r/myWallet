@@ -51,6 +51,7 @@ It includes real-time **SMS notifications** for verification and top-up operatio
 ![Features Section](images/dashboard.png)
 ![Features Section](images/wallet1.png)
 ![Features Section](images/wallet2.png)
+![Features Section](images/report.png)
 
 ---
 
